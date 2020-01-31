@@ -14,33 +14,48 @@ ZohoDocsSDK
 
 
 # List of functions:
-* TrashFileFolder
-* DeleteFileFolder
-* RenameFileFolder
-* MoveFileFolder
-* MoveMultipleFileFolder
-* CopyFile
-* CopyMultipleFile
-* CopyFolder
-* CopyMultipleFolder
-* DownloadFile
-* DownloadFileAsStream
-* Upload
-* FileRevisionDetails
-* CreateNewFolder
-* ListAllFiles
-* ListAllFolders
-* List
-* List2
-* ListRootFilesFolders
-* PublicFileFolder
-* UnPublicFileFolder
-* SharedDetails
-* ListPublicLink
-* DownloadPublicFile
-* ListTags
-* AddFileTag
-* RemoveFileTag
+**Token**
+GenerateAuthToken
+GetAuthTokenFromBrowser
+
+**Item**
+FD_Rename
+FD_Move
+FD_Trash
+FD_Delete
+FD_Share
+FD_UnShare
+FD_SharesMetadata
+D_Copy
+D_Upload
+D_Create
+D_List
+F_Copy
+F_Download
+F_DownloadAsStream
+F_RevisionMetadata
+F_AddTags
+F_RemoveTags
+
+**Items**
+FD_Move
+F_Copy
+D_Copy
+
+**General**
+get_Items
+get_Item
+ListAllFiles
+ListRoot
+ListPublicFolder
+DownloadPublicFile
+ListTags
+RootID
+ListAllFolders
+ListFilesAndFolders
+
+
+
 
 # Code simple:
 ```vb
