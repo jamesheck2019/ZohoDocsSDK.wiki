@@ -5,7 +5,7 @@
     var tokn_APIMode = ZohoDocsSDK.GetToken.GetAuthTokenFromBrowser;
     // OR
     // 'Browser Mode
-    var tokn_BrowserMode = Await; /* TODO ERROR: Skipped SkippedTokensTrivia *//* TODO ERROR: Skipped SkippedTokensTrivia */
+    var tokn_BrowserMode = Await ZohoDocsSDK.GetToken.GenerateAuthToken("your_email", "your_password");
                                                                                // 'set proxy and connection options
     ZohoDocsSDK.ConnectionSettings con = new ZohoDocsSDK.ConnectionSettings() { CloseConnection = true, TimeOut = TimeSpan.FromMinutes(30), Proxy = new ZohoDocsSDK.ProxyConfig() { SetProxy = true, ProxyIP = "127.0.0.1", ProxyPort = 8888, ProxyUsername = "user", ProxyPassword = "pass" } };
     // 'set api client
