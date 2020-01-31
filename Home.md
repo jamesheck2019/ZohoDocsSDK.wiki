@@ -15,44 +15,44 @@ ZohoDocsSDK
 
 # List of functions:
 **Token**
-GenerateAuthToken
-GetAuthTokenFromBrowser
+1. GenerateAuthToken
+1. GetAuthTokenFromBrowser
 
 **Item**
-FD_Rename
-FD_Move
-FD_Trash
-FD_Delete
-FD_Share
-FD_UnShare
-FD_SharesMetadata
-D_Copy
-D_Upload
-D_Create
-D_List
-F_Copy
-F_Download
-F_DownloadAsStream
-F_RevisionMetadata
-F_AddTags
-F_RemoveTags
+1. FD_Rename
+1. FD_Move
+1. FD_Trash
+1. FD_Delete
+1. FD_Share
+1. FD_UnShare
+1. FD_SharesMetadata
+1. D_Copy
+1. D_Upload
+1. D_Create
+1. D_List
+1. F_Copy
+1. F_Download
+1. F_DownloadAsStream
+1. F_RevisionMetadata
+1. F_AddTags
+1. F_RemoveTags
 
 **Items**
-FD_Move
-F_Copy
-D_Copy
+1. FD_Move
+1. F_Copy
+1. D_Copy
 
 **General**
-get_Items
-get_Item
-ListAllFiles
-ListRoot
-ListPublicFolder
-DownloadPublicFile
-ListTags
-RootID
-ListAllFolders
-ListFilesAndFolders
+1. get_Items
+1. get_Item
+1. ListAllFiles
+1. ListRoot
+1. ListPublicFolder
+1. DownloadPublicFile
+1. ListTags
+1. RootID
+1. ListAllFolders
+1. ListFilesAndFolders
 
 
 
