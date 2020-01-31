@@ -1,4 +1,4 @@
-Welcome to the ZohoDocsSDK wiki!
+ZohoDocsSDK
 
 `Download:`[https://github.com/loudKode/ZohoDocsSDK/releases](https://github.com/loudKode/ZohoDocsSDK/releases)<br>
 `NuGet:`
