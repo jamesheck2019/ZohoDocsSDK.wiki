@@ -3,6 +3,8 @@
 `Download:`[https://github.com/loudKode/ZohoDocsSDK/releases](https://github.com/loudKode/ZohoDocsSDK/releases)<br>
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.ZohoDocsSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.ZohoDocsSDK)<br>
+`Help:`
+[https://github.com/jamesheck2019/ZohoDocsSDK/wiki](https://github.com/jamesheck2019/ZohoDocsSDK/wiki)<br>
 
 # Features
 * Assemblies for .NET 4.5.2 and .NET Standard 2.0
