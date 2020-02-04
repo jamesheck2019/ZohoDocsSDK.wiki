@@ -1,6 +1,6 @@
 ## ZohoDocsSDK
 
-`Download:`[https://github.com/loudKode/ZohoDocsSDK/releases](https://github.com/loudKode/ZohoDocsSDK/releases)<br>
+`Download:`[https://github.com/jamesheck2019/ZohoDocsSDK/releases](https://github.com/jamesheck2019/ZohoDocsSDK/releases)<br>
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.ZohoDocsSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.ZohoDocsSDK)<br>
 `Help:`
