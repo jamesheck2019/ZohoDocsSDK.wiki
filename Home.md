@@ -17,8 +17,8 @@
 
 # List of functions:
 **Token**
-1. GenerateAuthToken
-1. GetAuthTokenFromBrowser
+> * GenerateAuthToken
+> * GetAuthTokenFromBrowser
 
 **File**
 > * AddTags
