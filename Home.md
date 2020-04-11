@@ -77,7 +77,7 @@
 ![codemap](https://i.postimg.cc/sxWfpyrm/zd-codemap.png)
 
 # Code simple:
-```vb
+```csharp
 //'first get auth token (one time only)
 // API Mode
 var tokn_APIMode = ZohoDocsSDK.Authentication.GetAuthTokenFromBrowser();
