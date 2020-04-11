@@ -20,41 +20,57 @@
 1. GenerateAuthToken
 1. GetAuthTokenFromBrowser
 
-**Item**
-1. FD_Rename
-1. FD_Move
-1. FD_Trash
-1. FD_Delete
-1. FD_Share
-1. FD_UnShare
-1. FD_SharesMetadata
-1. D_Copy
-1. D_Upload
-1. D_Create
-1. D_List
-1. F_Copy
-1. F_Download
-1. F_DownloadAsStream
-1. F_RevisionMetadata
-1. F_AddTags
-1. F_RemoveTags
+**File**
+> * AddTags
+> * Copy
+> * Delete
+> * Download
+> * DownloadAsStream
+> * Move
+> * RemoveTags
+> * Rename
+> * RevisionMetadata
+> * Share
+> * SharedDetails
+> * Trash
+> * UnShare
 
-**Items**
-1. FD_Move
-1. F_Copy
-1. D_Copy
+**Folder**
+> * Copy
+> * Create
+> * Delete
+> * List
+> * List2
+> * ListSubFilesRecursively
+> * ListSubFoldersRecursively
+> * Move
+> * Rename
+> * Share
+> * SharedDetails
+> * Trash
+> * UnShare
+> * Upload
 
-**General**
-1. get_Items
-1. get_Item
-1. ListAllFiles
-1. ListRoot
-1. ListPublicFolder
-1. DownloadPublicFile
-1. ListTags
-1. RootID
-1. ListAllFolders
-1. ListFilesAndFolders
+**Files**
+> * Copy
+> * Move
+
+**Folders**
+> * Copy
+> * Move
+
+**Root**
+> * RootID
+> * Create
+> * List
+> * ListSubFilesRecursively
+> * ListSubFoldersRecursively
+> * Upload
+> * ListPublicFolder
+> * DownloadPublicFile
+> * ListTags
+
+
 
 
 # CodeMap:
